@@ -1,0 +1,6 @@
+configs:
+  mongoUri: "mongodb://mongo:27017"
+  database: "pulsar"
+  collection: "messages"
+  batchSize: 100
+  batchTimeMs: 2000
